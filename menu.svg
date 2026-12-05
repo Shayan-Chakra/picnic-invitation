@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1120">
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#1b3919"/><stop offset="1" stop-color="#53642a"/></linearGradient><linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff0a0"/><stop offset=".5" stop-color="#d99b28"/><stop offset="1" stop-color="#8d4d0b"/></linearGradient><linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fff5d8"/><stop offset="1" stop-color="#e9c88a"/></linearGradient></defs>
+<rect width="720" height="1120" fill="url(#bg)"/><path d="M0 0H720V1120H0Z" fill="none" stroke="#dba63d" stroke-width="6"/>
+<path d="M95 75Q95 35 145 35H575Q625 35 625 75V1030Q625 1080 575 1080H145Q95 1080 95 1030Z" fill="url(#paper)" stroke="url(#gold)" stroke-width="14"/>
+<path d="M125 100Q125 70 160 70H560Q595 70 595 100V1000Q595 1045 560 1045H160Q125 1045 125 1000Z" fill="none" stroke="#a36a1c" stroke-width="3"/>
+<path d="M180 120Q180 95 210 95H510Q540 95 540 120V240Q540 265 510 265H210Q180 265 180 240Z" fill="#740d18" stroke="url(#gold)" stroke-width="8"/>
+<g fill="#fff0c8" text-anchor="middle" font-family="serif" font-weight="bold"><text x="360" y="170" font-size="48">পিকনিকের</text><text x="360" y="225" font-size="48">আজকের মেনু</text></g>
+<g fill="#641019" font-family="serif" font-weight="bold" font-size="36">
+<text x="190" y="345">1. সাদা ভাত</text><text x="190" y="410">2. ডাল (মাছের মাথা দিয়ে)</text><text x="190" y="475">3. আলুর চিপস</text><text x="190" y="540">4. চিংড়ি মাছের মালাইকারি</text><text x="190" y="605">5. দই / সরবে কাতলা</text><text x="190" y="670">6. চিকেন কষা</text><text x="190" y="735">7. পায়েস</text><text x="190" y="800">8. রসগোল্লা</text><text x="190" y="865">9. চাটনি</text><text x="190" y="930">10. পাঁপড়</text></g>
+<path d="M160 965Q360 1000 560 965V1030H160Z" fill="#790e19" stroke="url(#gold)" stroke-width="5"/><text x="360" y="1007" fill="#fff0c8" font-family="serif" font-size="29" text-anchor="middle">সবার জন্য রইল খাওয়া ও আনন্দের আমন্ত্রণ</text>
+<g font-size="60" text-anchor="middle"><text x="60" y="420">🏮</text><text x="660" y="420">🏮</text><text x="55" y="970">🍚</text><text x="665" y="970">🍤</text></g>
+</svg>
