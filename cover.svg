@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 980">
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#8f1520"/><stop offset="1" stop-color="#40060d"/></linearGradient><linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff0a0"/><stop offset=".5" stop-color="#d99b28"/><stop offset="1" stop-color="#8d4d0b"/></linearGradient><linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fff5d8"/><stop offset="1" stop-color="#e9c88a"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="720" height="980" fill="url(#bg)"/><path d="M20 0L700 0 720 980 0 980Z" fill="none" stroke="#dba63d" stroke-width="5"/>
+<g fill="#ffd66d" opacity=".8" font-size="32"><text x="80" y="100">✦</text><text x="610" y="140">✧</text><text x="120" y="800">✧</text><text x="580" y="760">✦</text></g>
+<g transform="translate(360 320)"><path d="M-275 -160Q-275 -215 -210 -215H210Q275 -215 275 -160V120Q275 180 210 180H-210Q-275 180 -275 120Z" fill="url(#paper)" stroke="url(#gold)" stroke-width="15"/><path d="M-245 -145Q-245 -185 -200 -185H200Q245 -185 245 -145V105Q245 145 200 145H-200Q-245 145 -245 105Z" fill="none" stroke="#9d681d" stroke-width="3"/></g>
+<g fill="#6b0c14" text-anchor="middle" font-family="serif" font-weight="bold"><text x="360" y="285" font-size="76">পিকনিকের</text><text x="360" y="380" font-size="76">আজকের মেনু</text></g>
+<g fill="#f8d36c" text-anchor="middle" font-size="34" font-family="sans-serif"><text x="360" y="555">দেখতে চান?</text></g>
+<rect x="240" y="590" width="240" height="82" rx="40" fill="url(#gold)" stroke="#fff0a0" stroke-width="5" filter="url(#glow)"/><text x="360" y="645" fill="#641019" font-size="42" font-weight="bold" text-anchor="middle" font-family="sans-serif">Tap Here</text>
+<g font-size="85" text-anchor="middle"><text x="110" y="760">🍚</text><text x="610" y="760">🍤</text><text x="360" y="865">🍛</text></g>
+<text x="360" y="940" fill="#f5d58a" text-anchor="middle" font-size="24">একসাথে খাওয়া, গল্প আর আনন্দের আমন্ত্রণ</text>
+</svg>
